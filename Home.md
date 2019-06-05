@@ -88,7 +88,7 @@ There is a special MQTT client "sniffer" application which understands the
 publish/subscribe patterns used by BACnet/MQTT and can also decode the network
 and application layer messages inside.
 ```
-    $ python3.5 sniffer.py --help
+    $ python3 sniffer.py --help
     usage: sniffer.py [-h] [--buggers] [--debug [DEBUG [DEBUG ...]]] [--color]
               [--lan LAN] [--host HOST] [--port PORT]
               [--keepalive KEEPALIVE]
@@ -110,7 +110,7 @@ This suite of applications comes with a BACnet/IPv4 to BACnet/MQTT router.  This
 is very similar to other BACnet routers, it simply repackages BACnet traffic
 from one network to another.
 ```
-    $ python3.5 mqtt2ip.py --help
+    $ python3 mqtt2ip.py --help
     usage: mqtt2ip.py [-h] [--buggers] [--debug [DEBUG [DEBUG ...]]] [--color]
               [--host HOST] [--port PORT] [--keepalive KEEPALIVE]
               lan addr1 net1 addr2 net2
